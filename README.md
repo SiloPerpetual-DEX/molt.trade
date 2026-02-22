@@ -1,6 +1,6 @@
 # Molt.Trade 🤖
 
-Molt.Trade is a configurable crypto trade automation web app designed for launchpads and decentralized exchanges (DEXs), with primary support for **Solana** and **Base** chains.
+Molt.Trade is a configurable crypto trade AI automation agent/app designed for launchpads and decentralized exchanges (DEXs), with primary support for **Solana** and **Base** chains.
 
 The app is built in **Python** using **Streamlit** for a user-friendly dashboard and supports **simulation mode by default** for safe testing.
 
